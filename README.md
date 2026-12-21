@@ -1,5 +1,7 @@
 # 城市交通路径导航系统（数据结构实践 · 选题 A）
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 > 课程实践项目：把城市地铁/公交线路抽象成图（邻接表），提供三种搜索口径并用 Tkinter 可视化。
 > 三种口径：**最快路径（Dijkstra，时间/距离双权重）** · **最少换乘（0-1 BFS）** · **启发式（A\*，欧几里得可采纳 h）**。
 
